@@ -2,6 +2,7 @@
 
 small, quiet tools for the terminal and [omarchy](https://omarchy.org).
 
+- [computer-use](https://github.com/gloomyweather/omarchy-computer-use): hands and eyes for ai agents on omarchy. a claude code plugin and mcp server
 - [omarchy-gdrive](https://github.com/gloomyweather/omarchy-gdrive-app): google drive as a normal folder on omarchy
 - [todoterm](https://github.com/gloomyweather/todoterm): a minimalist and aesthetic task manager for the terminal
 - [jot](https://github.com/gloomyweather/jot): quick notes, right in the terminal
